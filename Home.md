@@ -1,3 +1,5 @@
+[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png ""
+
 <b>Quick Start</b>
 
 * Resize the TaskClerk window so you can see the 3 main views. Use the splitter bar (the bar between each view) to get the pie chart or TaskList just right.

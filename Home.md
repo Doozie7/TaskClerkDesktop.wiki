@@ -1,4 +1,4 @@
-[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png ""
+(https://github.com/Doozie7/TaskClerkDesktop.wiki.git/mini-screen-shot-1.jpg, "")
 
 <b>Quick Start</b>
 

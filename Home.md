@@ -1,4 +1,4 @@
-
+![diagram](http://tleyden-misc.s3.amazonaws.com/blog_images/joyent_container_hello_world.png)
 (/images/mini-screen-shot-1.jpg|Screen Shot)
 
 <b>Quick Start</b>

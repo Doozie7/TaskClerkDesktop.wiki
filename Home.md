@@ -1,7 +1,6 @@
 
 [[/images/mini-screen-shot-1.jpg|Screen Shot]]
 
-
 <b>Quick Start</b>
 
 * Resize the TaskClerk window so you can see the 3 main views. Use the splitter bar (the bar between each view) to get the pie chart or TaskList just right.

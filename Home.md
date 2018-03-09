@@ -1,4 +1,4 @@
-(https://github.com/Doozie7/TaskClerkDesktop.wiki.git/mini-screen-shot-1.jpg, "")
+![](https://github.com/Doozie7/TaskClerkDesktop.wiki.git/mini-screen-shot-1.jpg "screen shot")
 
 <b>Quick Start</b>
 

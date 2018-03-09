@@ -1,5 +1,5 @@
 
-[[/images/mini-screen-shot-1.jpg|Screen Shot]]
+(/images/mini-screen-shot-1.jpg|Screen Shot)
 
 <b>Quick Start</b>
 

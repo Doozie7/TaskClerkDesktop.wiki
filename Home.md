@@ -1,5 +1,4 @@
-
-[[/images/mini-screen-shot-1.jpg|Screen Shot]]
+![diagram](https://github.com/Doozie7/TaskClerkDesktop/blob/master/Collateral/mini-screen-shot-1.JPG?raw=true)
 
 <b>Quick Start</b>
 
